@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+.container {
+    @apply w-full h-auto py-10 px-5 
+    bg-[var(--bg)] 
+    rounded-2xl
+    relative
+    overflow-hidden
+}
+
+.container:hover::before{
+    @apply w-[400px] h-[400px] 
+}
+
+.container::before {
+    content: ' ';
+    @apply w-[200px] h-[200px]
+    absolute top-0 right-0 translate-x-1/2 -translate-y-1/2
+    bg-[var(--purple)] blur-2xl opacity-50
+    rounded-[50%]
+    transition-all duration-500
+
+}
+
+.container div {
+    @apply w-15 h-15 mb-3
+    flex justify-center items-center text-3xl 
+    bg-[var(--bg)] text-[var(--text)]
+    border-2 border-[var(--purple)] 
+    rounded-2xl 
+}
+
+.container h3 {
+    @apply text-3xl mb-3
+}
+
+.container p {
+    @apply text-base
+
+    xl:text-base
+}

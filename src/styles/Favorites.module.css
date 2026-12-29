@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.container {
+    @apply w-full h-auto
+    grid grid-cols-2 gap-5
+    
+    xl:grid-cols-4
+}
+
+.movieCard {
+    @apply text-xl space-y-3 text-center
+    border rounded-xl border-[var(--secondary)]
+}
+
+.movieCard img {
+    @apply mx-auto
+}

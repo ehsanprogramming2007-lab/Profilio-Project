@@ -1,0 +1,11 @@
+import axios from "axios";
+
+const stockIntance = axios.create({
+baseURL: "https://finnhub.io/api/v1",
+
+params: {
+token: import.meta.env.VITE_STOCK_API_KEY,
+},
+});
+
+export default stockIntance;

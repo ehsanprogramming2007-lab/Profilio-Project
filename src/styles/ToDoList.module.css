@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+.container {
+    @apply w-full h-auto pb-6 
+    rounded-br-xl rounded-bl-xl
+    border border-[var(--secondary)]
+}
+
+.addingToDo {
+    @apply w-full h-auto
+}
+
+.addingToDo h1 {
+    @apply text-3xl text-center py-5
+    bg-[var(--secondary)]
+}
+
+.toDos {
+    @apply w-full h-auto p-2
+    grid grid-cols-2 gap-2
+    border-b border-[var(--secondary)] 
+
+    xl:grid-cols-3
+}
+
+.toDoItem {
+    @apply h-[200px]
+    flex flex-col justify-evenly items-center  
+    border border-[var(--pink)] rounded-xl
+}
+
+.toDoItem h3 {
+    @apply text-base
+
+    xl:text-2xl 
+}
+
+.toDoItem p {
+    @apply xl:text-xl
+}
+
+form {
+    @apply flex flex-col justify-between items-center gap-5 py-5
+}
+
+.subjectDiv {
+    @apply w-[80%] h-auto mx-auto py-2
+    flex flex-col space-y-2
+    text-xl 
+
+    xl:w-1/2
+}
+
+.subjectDiv input {
+    @apply w-full p-3 
+    border border-[var(--purple)]
+    rounded-sm
+}
+
+.descriptionDiv {
+    @apply w-[80%] h-auto mx-auto
+    text-xl space-y-3
+
+    xl:w-1/2
+}
+
+.descriptionDiv textarea {
+    @apply w-full border border-[var(--purple)] resize-none p-3
+    mt-2 rounded-sm
+}
+
+.submitBtn {
+    @apply w-1/2 py-2 text-xl 
+    border border-[var(--purple)]
+    flex justify-center items-center
+    rounded-sm cursor-pointer
+}

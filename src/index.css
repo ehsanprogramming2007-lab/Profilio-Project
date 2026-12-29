@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import "bootstrap-icons/font/bootstrap-icons";
+
+@import "tailwindcss";
+
+:root {
+--purple: #612d53;
+--purple-light: #8b3f76;
+--pink: #853953;
+--magenta: #a83d78;
+--violet: #6d4bc3;
+}
+
+.dark {
+--bg: #000;
+--text: #f3f4f4;
+--secondary: #2c2c2c;
+}
+
+.light {
+--bg: #f3f4f4;
+--text: #000;
+--secondary: #cfcfcf;
+}
+
+/* ریست استایل‌ها */
+
+* {
+  @apply p-0 m-0 box-border;
+  }
+
+/* اسکرول‌بار تمام صفحه */
+html {
+scrollbar-width: thin;
+scrollbar-color: var(--bg) var(--purple);
+}
+
+::-webkit-scrollbar {
+width: 10px;
+height: 10px;
+}
+
+::-webkit-scrollbar-track {
+background: var(--purple);
+}
+
+::-webkit-scrollbar-thumb {
+background-color: var(--bg);
+border: 2px solid var(--purple);
+border-radius: 10px;
+}
+
+/* اسکرول‌بار بخش‌های داخلی */
+*::-webkit-scrollbar {
+width: 10px;
+height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+background: var(--purple);
+}
+
+*::-webkit-scrollbar-thumb {
+background-color: var(--bg);
+border: 2px solid var(--purple);
+border-radius: 10px;
+}

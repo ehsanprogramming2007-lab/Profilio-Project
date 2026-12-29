@@ -1,0 +1,34 @@
+{
+    "movies" : [
+        {
+      "id": 1,
+      "image": "/assets/backRooms.webp",
+      "name": "Backrooms"
+    },
+    {
+      "id": 2,
+      "image": "/assets/deathOfRobinHood.webp",
+      "name": "Death of Robin Hood"
+    },
+    {
+      "id": 3,
+      "image": "/assets/EvilDeadBurn.webp",
+      "name": "Evil Dead Burn"
+    },
+    {
+      "id": 4,
+      "image": "/assets/obssesion.webp",
+      "name": "Obssesion"
+    },
+    {
+      "id": 5,
+      "image": "/assets/odyssey.webp",
+      "name": "Odyssey"
+    },
+    {
+      "id": 6,
+      "image": "/assets/spiderMan.webp",
+      "name": "Spider Man"
+    }
+    ]
+}

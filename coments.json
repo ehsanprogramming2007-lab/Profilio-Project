@@ -1,0 +1,103 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "name": "John Carter",
+      "email": "john.carter@example.com",
+      "subject": "Great Portfolio",
+      "message": "Your portfolio looks clean and professional. I really like the overall design."
+    },
+    {
+      "id": "2",
+      "name": "Emily Watson",
+      "email": "emily.watson@example.com",
+      "subject": "Website Design",
+      "message": "The animations are smooth and make the website feel much more interactive."
+    },
+    {
+      "id": "3",
+      "name": "Michael Brown",
+      "email": "michael.brown@example.com",
+      "subject": "Nice Work",
+      "message": "I enjoyed exploring your projects. The movie application is especially interesting."
+    },
+    {
+      "id": "4",
+      "name": "Sophia Miller",
+      "email": "sophia.miller@example.com",
+      "subject": "Feedback",
+      "message": "The website is easy to navigate, and the typography works really well with the design."
+    },
+    {
+      "id": "5",
+      "name": "Daniel Wilson",
+      "email": "daniel.wilson@example.com",
+      "subject": "React Project",
+      "message": "Your React projects show a good understanding of components and state management."
+    },
+    {
+      "id": "6",
+      "name": "Olivia Davis",
+      "email": "olivia.davis@example.com",
+      "subject": "Beautiful UI",
+      "message": "I really like the color palette and the way you organized the different sections."
+    },
+    {
+      "id": "7",
+      "name": "James Anderson",
+      "email": "james.anderson@example.com",
+      "subject": "Suggestion",
+      "message": "It would be nice to see a dark mode option for the portfolio in the future."
+    },
+    {
+      "id": "8",
+      "name": "Emma Taylor",
+      "email": "emma.taylor@example.com",
+      "subject": "Amazing Projects",
+      "message": "Your projects are well presented and give a clear idea of your frontend development skills."
+    },
+    {
+      "id": "9",
+      "name": "William Thomas",
+      "email": "william.thomas@example.com",
+      "subject": "Contact Section",
+      "message": "The contact section is simple and clear. It makes it easy for visitors to get in touch."
+    },
+    {
+      "id": "10",
+      "name": "Ava Martin",
+      "email": "ava.martin@example.com",
+      "subject": "Keep Going",
+      "message": "Great work so far! Keep improving your projects and adding new ideas to your portfolio."
+    },
+    {
+      "name": "ali",
+      "email": "ehsanvv19@gmail.com",
+      "subject": "great",
+      "message": "he is great",
+      "id": "tEL0HmvkhPo"
+    },
+    {
+      "name": "abbas",
+      "email": "ehsanvv19@gmail.com",
+      "subject": "good work",
+      "message": "sdfd",
+      "id": "Jo8VJv3AQO0"
+    },
+    {
+      "name": "Hana",
+      "email": "Hana@gmail.com",
+      "subject": "very practical",
+      "message": "He is great",
+      "id": "4oh1y69ewno"
+    },
+    {
+      "name": "fdd",
+      "email": "ehsanvv19@gmail.com",
+      "subject": "sdfsfsfsf",
+      "message": "asfs",
+      "id": "lTh0ho9IMjI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

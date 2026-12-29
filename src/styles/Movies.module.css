@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+
+.container {
+    @apply w-full h-full relative
+}
+
+.sliderContainer {
+    @apply w-[100%] h-auto mx-auto
+    overflow-hidden relative
+    text-white
+}
+
+.slider {
+    @apply w-auto h-auto
+    flex
+}
+
+.transitionOn {
+    @apply transition-all duration-500 ease-in-out
+}
+
+.transitionOff {
+    @apply transition-none
+}
+
+.imgTitle {
+    @apply w-full h-full
+    relative 
+    rounded-none shrink-0
+}
+
+.imgTitle img {
+    @apply w-full h-full
+}
+
+.titleBtn {
+    @apply w-auto h-auto p-5
+    flex flex-col justify-center items-center
+    z-10
+    absolute bottom-5 left-1/2 -translate-x-1/2
+}
+
+.titleBtn::before {
+    content: ' ';
+    @apply w-full h-full rounded-2xl
+    bg-black opacity-60 -z-10
+    absolute inset-0
+}
+
+.titleBtn h3 {
+    @apply text-xl
+}
+
+.titleBtn button {
+    @apply w-auto h-auto p-2 mt-2
+    border border-white rounded-2xl
+}
+
+.nextBtn {
+    @apply w-10 h-10 rounded-xl
+    absolute top-1/2 right-5 -translate-y-1/2
+}
+
+.nextBtn::before {
+    content: ' ';
+    @apply w-full h-full 
+    absolute inset-0
+    bg-black opacity-50 
+    rounded-xl
+}
+.prevBtn {
+    @apply w-10 h-10 rounded-xl
+    absolute top-1/2 left-5 -translate-y-1/2 
+}
+
+.prevBtn::before {
+    content: ' ';
+    @apply w-full h-full rounded-xl
+    absolute inset-0
+    bg-black opacity-50 
+}
+
+
+
+.favorite {
+    @apply flex text-2xl mt-10 justify-start items-center space-x-3
+}
+
+
+
+
+.movieList {
+    @apply w-full h-auto mt-20 
+    pb-20 grid grid-cols-2 gap-2
+
+    xl:grid-cols-4
+}
+
+.moviesLoading {
+    @apply w-full h-auto mt-20
+    pb-20 flex justify-center items-center 
+}
+
+.movieCard {
+    @apply  flex flex-col justify-around items-center
+    rounded-xl space-y-2 border border-[var(--secondary)]
+    pb-5
+}
+
+.movieCard h1 {
+    @apply text-xl text-center mt-3
+}
+
+.movieCard img {
+    @apply mx-auto
+}
+
+/* .movieCard img {
+    @apply rounded-b-none
+} */
+
+.movieList button {
+    @apply w-auto h-auto
+    absolute left-1/2 bottom-0 -translate-x-1/2 
+    px-20 py-3 border-2 border-[var(--secondary)]
+    whitespace-nowrap text-xl
+}
+
